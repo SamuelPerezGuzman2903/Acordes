@@ -1,0 +1,100 @@
+body{
+    background: linear-gradient(90deg,lightblue, rgb(142, 142, 255), rgb(42, 42, 255), rgb(4, 4, 218));
+    color:white;
+}
+
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 60px;
+    text-align: center;
+    color: white;
+    animation: text-focus-in 5.5s ;
+}
+
+a{
+  background: black;
+  text-decoration: none;
+  border-radius: 40px;
+  margin: 20px;
+  border-style: dashed;
+}
+
+.presentacion{
+  background: black;
+  text-align: center;
+  height: 48px;
+  border-radius: 30px;
+}
+
+h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    text-align: center;
+    color: white;
+    border-radius: 40px;
+    margin: 40px;
+    text-align: center;
+	animation: text-focus-in 5.5s ;
+    background: linear-gradient(-90deg, red, navy, green, pink, yellow, lightgreen);
+    background-clip: text;
+    animation: arcoiris 5s linear infinite;
+    font-size: 25px;
+    color: transparent;
+    background-color: black;
+}
+@keyframes arcoiris {
+    from{filter: hue-rotate(0deg);}
+    to{filter: hue-rotate(360deg);}
+}
+
+.acordes{
+        width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+     justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.regreso{
+    background: linear-gradient(-90deg, red, navy, green, pink, yellow, lightgreen);
+    background-clip: text;
+    animation: arcoiris 5s linear infinite;
+    font-size: 50px;
+    color: transparent;
+    background-color: black;
+    text-align: center;
+    justify-content: center;
+}
+
+@keyframes arcoiris {
+    from{filter: hue-rotate(0deg);}
+    to{filter: hue-rotate(360deg);}
+}
+
+@-webkit-keyframes text-focus-in {
+  0% {
+    -webkit-filter: blur(12px);
+            filter: blur(12px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-filter: blur(0px);
+            filter: blur(0px);
+    opacity: 1;
+  }
+}
+@keyframes text-focus-in {
+  0% {
+    -webkit-filter: blur(12px);
+            filter: blur(12px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-filter: blur(0px);
+            filter: blur(0px);
+    opacity: 1;
+  }
+}

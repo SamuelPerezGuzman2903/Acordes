@@ -1,0 +1,265 @@
+body{
+    background: linear-gradient(90deg,lightpink, lightblue, lightgreen, lightyellow);
+    margin: 20px;
+    border: 10px;
+}
+
+h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    text-align: center;
+    border-radius: 40px;
+    margin: 20px;
+    box-shadow: 7px 7px 7px 7px white;
+}
+
+.titulo{
+    color: white;
+    border-radius: 40px;
+    margin: 20px;
+    text-align: center;
+	animation: text-focus-in 5.5s ;
+    background: black center;
+    box-shadow: 8px 8x 8px 8px white;
+}
+   
+.subtitulo{
+    background: black;
+    border-radius: 40px;
+    margin:20px;
+    text-align: center;
+}
+
+h1,h2{
+    background: linear-gradient(-90deg, red, navy, green, pink, yellow, lightgreen);
+    background-clip: text;
+    animation: arcoiris 5s linear infinite;
+    font-size: 50px;
+    color: transparent;
+    text-align: center;
+}
+
+@keyframes arcoiris {
+    from{filter: hue-rotate(0deg);}
+    to{filter: hue-rotate(360deg);}
+}
+
+.contenedor{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.video1{
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.video1 video {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    border: 2px solid #00aaff;
+}
+
+
+.titulo{
+    color: black;
+  font-family: "Bitcount Prop Single", system-ui;
+  font-size: 50px;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+.variantes{
+    justify-content: center;
+    text-align: center;
+    display: flex;
+}
+
+.acordesmayores{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 60px;
+    color: black;
+    background: url(acordesmayores.jpeg) ;
+    background-size: 100%;
+    margin: 100px;
+    border: 100px;
+    border-radius: 20px;
+    width: 340px;
+}
+
+.acordesmenores{
+text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 60px;
+    color: black;
+    background: url(acordesmenores.jpeg);
+    background-size: 110%;
+    margin: 100px;
+    border: 100px;
+    border-radius: 20px;
+    width: 340px;
+}
+
+.acordessostenidos{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 60px;
+    color: black;
+    background: url(acordessostenidos.jpeg);
+    background-size: 110%;
+    margin: 100px;
+    border: 100px;
+    border-radius: 20px;
+    width: 340px;
+}
+
+.acordesbemoles{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 60px;
+    color: black;
+    background: url(acordesbemoles.jpeg);
+    background-size: 110%;
+    margin: 100px;
+    border: 100px;
+    border-radius: 20px;
+    width: 340px;
+}
+
+.datos{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: xx-large;
+    border-radius: 10px;
+    margin: 10px;
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+}
+
+a:link{
+    color: green;
+}
+
+a:visited{
+    color: navy;
+}
+
+a:active{
+    color: red;
+}
+
+
+@-webkit-keyframes text-focus-in {
+  0% {
+    -webkit-filter: blur(12px);
+            filter: blur(12px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-filter: blur(0px);
+            filter: blur(0px);
+    opacity: 1;
+  }
+}
+@keyframes text-focus-in {
+  0% {
+    -webkit-filter: blur(12px);
+            filter: blur(12px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-filter: blur(0px);
+            filter: blur(0px);
+    opacity: 1;
+  }
+}
+
+.redessociales{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 28px;
+}
+
+p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: white;
+    border-radius: 40px;
+    margin: 20px;
+    text-align: center;
+	  animation: text-focus-in 5.5s ;
+    background: linear-gradient(-90deg, red, navy, green, pink, yellow, lightgreen);
+    background-clip: text;
+    animation: arcoiris 5s linear infinite;
+    font-size: 25px;
+    color: transparent;
+    height: 40px;
+}
+@keyframes arcoiris {
+    from{filter: hue-rotate(0deg);}
+    to{filter: hue-rotate(360deg);}
+}
+
+.datos{
+  background: black;
+  text-align: center;
+  height: 48px;
+  border-radius: 30px;
+}
+
+.confetti{
+    text-align: center;
+}
+
+button{
+    padding: 15px 30px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #ff6f61, #d6336c, #4a90e2);
+    background-size: 300% 300%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    outline: none;
+    animation: gradientAnimation 5s infinite;
+}
+
+button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3)
+}
+
+@keyframes gradientAnimation {
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
